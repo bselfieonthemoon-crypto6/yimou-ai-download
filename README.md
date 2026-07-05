@@ -23,7 +23,7 @@ Pages 类静态站点适合放网页，不适合直接放大安装包。GitHub R
 3. 上传这两个文件到 release：
    - `flow-lite/dist/衣谋Ai-0.1.0.dmg`
    - `flow-lite/dist/衣谋Ai-Setup-0.1.0.exe`
-4. 打开 `download-page/index.html`，把两个下载链接里的 `YOUR_NAME/YOUR_REPO` 替换成你的 GitHub 用户名和仓库名。
+4. 下载页已经使用当前仓库的 release 链接。
 5. 把 `download-page` 目录部署到 GitHub Pages 或 Cloudflare Pages。
 
 ## 本地预览
@@ -42,4 +42,3 @@ python3 -m http.server 8080
 ```text
 http://localhost:8080
 ```
-
